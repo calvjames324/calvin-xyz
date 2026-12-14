@@ -8,7 +8,7 @@ type Props = CollectionEntry<'blog'>['data'];
 const { title, description, pubDate, updatedDate, heroImage, socialImage } = Astro.props;
 ---
 
-<Base title={title} description={description} image={socialImage ?? heroImage} mainClass="px-0 py-8 sm:px-4">
+<Base title={title} description={description} image={socialImage ?? heroImage} mainClass="px-0 py-8">
 	<article class="mx-auto max-w-none font-body sm:max-w-3xl">
 		<!-- Hero image -->
 		{heroImage && (
@@ -24,7 +24,7 @@ const { title, description, pubDate, updatedDate, heroImage, socialImage } = Ast
 		)}
 
 		<!-- Content -->
-		<div class="prose prose-lg prose-invert mx-0 text-(--ink) sm:mx-auto">
+		<div class="prose prose-lg mx-0 text-(--ink) sm:mx-auto">
 			<!-- Title + dates -->
 			<div class="prose prose-lg mt-2 mb-8 text-left sm:text-center">
 				<div class="text-sm prose prose-lg mx-0 mb-2 text-(--primary) text-left sm:mx-auto sm:text-center">

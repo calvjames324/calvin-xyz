@@ -7,12 +7,12 @@
 @import "tailwindcss";
 @source "../**/*.{astro,html,md,mdx,js,ts,jsx,tsx}";
 :root {
-	--background: #000000;
-	--primary: #f5f1e8;
-	--secondary: #f5f1e8;
-	--primary-acc: #f5f1e8;
-	--secondary-acc: #f5f1e8;
-	--ink: #f5f1e8;
+	--background: #ffffff;
+	--primary: #000000;
+	--secondary: #000000;
+	--primary-acc: #000000;
+	--secondary-acc: #000000;
+	--ink: #000000;
 	--updates-bg: color-mix(in srgb, var(--primary) 10%, var(--background) 90%);
 	--ink-muted: color-mix(in srgb, var(--secondary) 60%, var(--background));
 	--accent: var(--primary);
@@ -48,9 +48,9 @@ body {
 	inset: 0;
 	background-image: url("/noise.svg");
 	opacity: 0.3;
-	filter: brightness(1.7) contrast(2.1);
+	filter: contrast(2.1);
 	pointer-events: none;
-	mix-blend-mode: screen;
+	mix-blend-mode: multiply;
 	z-index: 0;
 }
 
@@ -71,9 +71,9 @@ body {
 	inset: 0;
 	background-image: url("/noise.svg");
 	opacity: 0.3;
-	filter: brightness(1.7) contrast(2.1);
+	filter: contrast(2.1);
 	pointer-events: none;
-	mix-blend-mode: screen;
+	mix-blend-mode: multiply;
 	z-index: 0;
 }
 
@@ -94,9 +94,9 @@ body {
 	inset: 0;
 	background-image: url("/noise.svg");
 	opacity: 0.3;
-	filter: brightness(1.7) contrast(2.1);
+	filter: contrast(2.1);
 	pointer-events: none;
-	mix-blend-mode: screen;
+	mix-blend-mode: multiply;
 	z-index: 0;
 }
 
